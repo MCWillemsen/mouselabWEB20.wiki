@@ -4,3 +4,6 @@ The demo included in files has 3 pages: **tv.php**, **gamble.php** and **gamble2
 * **gamble2.php** uses the same JSON file as gamble, but uses the second set (dynSet2) in the json file which flips the columns and rows with a different layout.
 
 Data can be viewed with the datalyser, just as in mouselabWEB 1.0. Not all new features have been ported to the datalyser (such as replay). The current version captures touch events labeled as touchover an touchout, but the datalyser does not yet process these.
+
+You can test a live demo at:
+http://www.mouselabweb.org/MLWEB20demo/tv.php?subject=[yourname]&condnum=0
